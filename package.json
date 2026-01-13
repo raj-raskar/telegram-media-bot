@@ -1,0 +1,15 @@
+{
+  "name": "telegram-media-bot",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "wrangler pages dev public --binding TELEGRAM_BOT_TOKEN=your_token --binding TELEGRAM_GROUP_ID=your_group_id",
+    "deploy": "wrangler pages deploy public"
+  },
+  "dependencies": {
+    "formdata-node": "^6.0.3",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

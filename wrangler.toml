@@ -1,0 +1,9 @@
+name = "telegram-media-bot"
+compatibility_date = "2025-12-01"
+
+[vars]
+TELEGRAM_BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"
+TELEGRAM_GROUP_ID = "YOUR_GROUP_ID_HERE"
+
+[env.production]
+workers_dev = false
